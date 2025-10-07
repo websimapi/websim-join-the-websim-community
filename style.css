@@ -1,0 +1,221 @@
+:root {
+    --primary-color: #5865F2; /* Discord Blurple */
+    --background-color: #1e1f22; /* Dark background */
+    --surface-color: #2b2d31;
+    --text-color: #dbdee1;
+    --text-muted-color: #b5bac1;
+    --accent-color: #23A559; /* Discord Green */
+    --font-family: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.main-header {
+    background-color: var(--surface-color);
+    padding: 20px 0;
+    border-bottom: 1px solid #3d3f44;
+}
+
+.main-header h1 {
+    text-align: center;
+    font-size: 2rem;
+    color: #fff;
+}
+
+/* Hero Section */
+.hero {
+    background-image: linear-gradient(rgba(30, 31, 34, 0.8), rgba(30, 31, 34, 0.95)), url('hero-background.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 0;
+    border-bottom: 1px solid #3d3f44;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.hero-content .subtitle {
+    font-size: 1.2rem;
+    color: var(--text-muted-color);
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #4752C4;
+}
+
+.discord-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* General Section Styling */
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+/* Features Section */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: var(--surface-color);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #3d3f44;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+/* Channels Section */
+.channels {
+    background-color: var(--background-color);
+}
+
+.channels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.channel-card {
+    background-color: var(--surface-color);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-color);
+    border: 1px solid #3d3f44;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.channel-card:hover {
+    transform: translateY(-5px);
+    background-color: #36393f;
+}
+
+.channel-card img {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 20px;
+}
+
+.channel-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.channel-card p {
+    color: var(--text-muted-color);
+    font-size: 0.95rem;
+}
+
+/* Final CTA Section */
+.final-cta {
+    text-align: center;
+    background-color: var(--surface-color);
+    border-radius: 12px;
+    padding: 60px;
+}
+
+.final-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.final-cta p {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: var(--text-muted-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    border-top: 1px solid #3d3f44;
+    color: var(--text-muted-color);
+}
+
+/* Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
